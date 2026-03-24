@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import type { Avion } from "../types/aerofix";
 import { Plane, Search, AlertCircle, Loader2 } from "lucide-react";
@@ -147,6 +148,22 @@ export default function AvionesPage() {
                     >
                     {avion.enServicio ? "Operativo" : "Mantenimiento"}
                     </span>
+                    <div style={{ marginTop: "16px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                    <Link
+                    to={`/aviones/${avion.matricula}`}
+                    style={{
+                        padding: "6px 16px",
+                        backgroundColor: "#1e3a8a",
+                        color: "white",
+                        textDecoration: "none",
+                        borderRadius: "6px",
+                        fontSize: "14px",
+                        fontWeight: 500,
+                    }}
+                    >
+                    Ver detalle
+                    </Link>
+                </div>
                 </div>
                 </div>
             ))}

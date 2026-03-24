@@ -5,6 +5,7 @@ import Navigation from "./components/Navigation";
 import HomePage from "./pages/HomePage";
 import AvionesPage from "./pages/AvionesPage";
 import NotFoundPage from "./pages/NotFoundPage";
+import AvionDetailPage from "./pages/AvionDetailPage";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/aviones" element={<AvionesPage />} />
+            <Route path="/aviones/:matricula" element={<AvionDetailPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
