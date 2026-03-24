@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Navigation from "./components/Navigation";
 import HomePage from "./pages/HomePage";
+import AvionesPage from "./pages/AvionesPage";
 import NotFoundPage from "./pages/NotFoundPage";
 
 export default function App() {
@@ -11,9 +12,10 @@ export default function App() {
       <Header />
       <BrowserRouter>
         <Navigation />
-        <main style={{ flex: 1, padding: "20px" }}>
+        <main style={{ flex: 1, padding: "20px", width: "100%", maxWidth: "1200px", margin: "0 auto" }}>
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/aviones" element={<AvionesPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
