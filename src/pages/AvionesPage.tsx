@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import type { Avion } from "../types/aerofix";
-import { Plane, Search, AlertCircle, Loader2 } from "lucide-react";
+import { Plane, Search, AlertCircle, Loader2, PlusCircle } from "lucide-react";
 import AvionCard from "../components/AvionCard";
 import "./AvionesPage.css";
 
@@ -58,9 +59,16 @@ export default function AvionesPage() {
 
     return (
         <div className="page-container">
-        <div className="page-header">
+<div className="page-header">
+            <div className="page-header-title">
             <Plane size={28} />
             <h1 style={{ margin: 0 }}>Flota de Aviones</h1>
+            </div>
+            
+            <Link to="/nuevo-avion" className="btn-nuevo">
+            <PlusCircle size={20} />
+            Nuevo Avión
+            </Link>
         </div>
 
         <div className="filters-container">
