@@ -1,0 +1,43 @@
+.avion-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.avion-card-header h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.25rem;
+    color: #0f172a;
+}
+
+.avion-card-header p {
+    margin: 4px 0;
+    color: #475569;
+}
+
+.avion-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 15px;
+}
+
+.btn-link {
+    padding: 6px 16px;
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-link:hover {
+    background-color: #1e40af;
+}
