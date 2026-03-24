@@ -8,6 +8,7 @@ import NotFoundPage from "./pages/NotFoundPage";
 import AvionDetailPage from "./pages/AvionDetailPage";
 import MecanicosPage from "./pages/MecanicosPage";
 import MantenimientosPage from "./pages/MantenimientosPage";
+import NuevoAvionPage from "./pages/NuevoAvionPage";
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
             <Route path="/aviones/:matricula" element={<AvionDetailPage />} />
             <Route path="/mecanicos" element={<MecanicosPage />} />
             <Route path="/mantenimientos" element={<MantenimientosPage />} />
+            <Route path="/nuevo-avion" element={<NuevoAvionPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>

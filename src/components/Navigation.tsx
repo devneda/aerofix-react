@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { Home, Plane, Wrench, Users } from "lucide-react";
+import { Home, Plane, Wrench, Users, PlusCircle } from "lucide-react";
 
 export default function Navigation() {
     const navLinkStyle = ({ isActive }: { isActive: boolean }) => ({
@@ -45,6 +45,10 @@ export default function Navigation() {
         <NavLink to="/mecanicos" style={navLinkStyle}>
             <Users size={20} />
             Mecánicos
+        </NavLink>
+        <NavLink to="/nuevo-avion" style={navLinkStyle}>
+            <PlusCircle size={20} />
+            Nuevo Avión
         </NavLink>
         </nav>
     );
