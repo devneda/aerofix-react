@@ -86,6 +86,9 @@ export default function MantenimientosPage() {
             <option value="pendientes">En Proceso</option>
             </select>
         </div>
+        <div style={{ marginBottom: "16px", color: "#64748b", fontSize: "0.95rem", fontWeight: 500 }}>
+            Mostrando {mantenimientosFiltrados.length} de {mantenimientos.length} registros de mantenimiento
+        </div>
 
         {mantenimientosFiltrados.length === 0 ? (
             <div className="empty-state">

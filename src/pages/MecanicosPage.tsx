@@ -84,6 +84,9 @@ export default function MecanicosPage() {
             <option value="asignados">Asignados</option>
             </select>
         </div>
+        <div style={{ marginBottom: "16px", color: "#64748b", fontSize: "0.95rem", fontWeight: 500 }}>
+            Mostrando {mecanicosFiltrados.length} de {mecanicos.length} mecánicos
+        </div>
 
         {mecanicosFiltrados.length === 0 ? (
             <div className="empty-state">

@@ -59,51 +59,53 @@ export default function AvionesPage() {
 
     return (
         <div className="page-container">
-<div className="page-header">
-            <div className="page-header-title">
-            <Plane size={28} />
-            <h1 style={{ margin: 0 }}>Flota de Aviones</h1>
-            </div>
-            
-            <Link to="/nuevo-avion" className="btn-nuevo">
-            <PlusCircle size={20} />
-            Nuevo Avión
-            </Link>
-        </div>
-
-        <div className="filters-container">
-            <div className="search-box">
-            <Search size={18} color="#64748b" />
-            <input
-                type="text"
-                placeholder="Buscar por matrícula o modelo..."
-                value={busqueda}
-                onChange={(e) => setBusqueda(e.target.value)}
-            />
+            <div className="page-header">
+                <div className="page-header-title">
+                <Plane size={28} />
+                <h1 style={{ margin: 0 }}>Flota de Aviones</h1>
+                </div>
+                
+                <Link to="/nuevo-avion" className="btn-nuevo">
+                <PlusCircle size={20} />
+                Nuevo Avión
+                </Link>
             </div>
 
-            <select
-            className="select-filter"
-            value={filtroServicio}
-            onChange={(e) => setFiltroServicio(e.target.value)}
-            >
-            <option value="todos">Todos los estados</option>
-            <option value="activos">En Servicio</option>
-            <option value="inactivos">Fuera de Servicio</option>
-            </select>
-        </div>
+            <div className="filters-container">
+                <div className="search-box">
+                <Search size={18} color="#64748b" />
+                <input
+                    type="text"
+                    placeholder="Buscar por matrícula o modelo..."
+                    value={busqueda}
+                    onChange={(e) => setBusqueda(e.target.value)}
+                />
+                </div>
 
-        {avionesFiltrados.length === 0 ? (
-            <div className="empty-state">
-            <p>No se encontraron aviones que coincidan con los criterios de búsqueda.</p>
+                <select
+                className="select-filter"
+                value={filtroServicio}
+                onChange={(e) => setFiltroServicio(e.target.value)}>
+                    <option value="todos">Todos los estados</option>
+                    <option value="activos">En Servicio</option>
+                    <option value="inactivos">Fuera de Servicio</option>
+                </select>
             </div>
-        ) : (
-            <div className="grid-container">
-            {avionesFiltrados.map((avion) => (
-                <AvionCard key={avion.matricula} avion={avion} />
-            ))}
+            <div style={{ marginBottom: "16px", color: "#64748b", fontSize: "0.95rem", fontWeight: 500 }}>
+                Mostrando {avionesFiltrados.length} de {aviones.length} aviones
             </div>
-        )}
+
+            {avionesFiltrados.length === 0 ? (
+                <div className="empty-state">
+                    <p>No se encontraron aviones que coincidan con los criterios de búsqueda.</p>
+                </div>
+            ) : (
+                <div className="grid-container">
+                {avionesFiltrados.map((avion) => (
+                    <AvionCard key={avion.matricula} avion={avion} />
+                ))}
+            </div>
+            )}
         </div>
     );
 }
