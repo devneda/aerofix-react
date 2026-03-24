@@ -1,0 +1,40 @@
+.home-page-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 60px 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+    background: white; 
+}
+
+.home-icon {
+    color: #1e3a8a;
+}
+
+.home-title {
+    font-size: 2.8rem;
+    color: #1e3a8a;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.home-subtitle {
+    font-size: 1.25rem;
+    color: #475569;
+    margin-bottom: 40px;
+    font-weight: 500;
+}
+
+.home-description {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.home-cta {
+    color: #64748b;
+    font-weight: 400;
+    font-size: 1.1rem;
+    margin: 0;
+}

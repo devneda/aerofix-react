@@ -49,7 +49,7 @@ export default function AvionDetailPage() {
     }
 
     return (
-        <div style={{ maxWidth: "800px", margin: "0 auto", background: "white", padding: "40px", borderRadius: "16px", boxShadow: "0 4px 6px rgba(0,0,0,0.05)" }}>
+        <div className="detalle-tarjeta" style={{ maxWidth: "800px", margin: "0 auto", background: "white", padding: "40px", borderRadius: "16px", boxShadow: "0 4px 6px rgba(0,0,0,0.05)" }}>
         <Link to="/aviones" style={{ display: "flex", alignItems: "center", gap: "8px", color: "#64748b", textDecoration: "none", marginBottom: "24px" }}>
             <ArrowLeft size={20} />
             Volver a la flota

@@ -1,29 +1,26 @@
 import { Plane } from "lucide-react";
+import "./HomePage.css";
 
 export default function HomePage() {
     return (
-        <div
-        style={{
-            maxWidth: "900px",
-            margin: "40px auto",
-            padding: "40px",
-            background: "white",
-            borderRadius: "16px",
-            boxShadow: "0 6px 20px rgba(0,0,0,0.08)",
-            textAlign: "center",
-        }}
-        >
+        <div className="home-page-container detalle-tarjeta">
+        
         <div style={{ display: "flex", justifyContent: "center", marginBottom: "20px" }}>
-            <Plane size={64} color="#1e3a8a" />
+            <Plane size={64} className="home-icon" />
         </div>
-        <h1 style={{ fontSize: "2.8rem", color: "#1e3a8a", marginBottom: "20px" }}>
+        
+        <h1 className="home-title">
             Bienvenido a AeroFix
         </h1>
-        <p style={{ fontSize: "1.25rem", color: "#475569", marginBottom: "40px" }}>
+        
+        <p className="home-subtitle">
             Sistema integral de gestión para mantenimiento aeronáutico.
         </p>
-        <div style={{ color: "#334155", fontWeight: "500" }}>
+
+        <div className="home-description">
+            <p className="home-cta">
             Selecciona una opción en el menú superior para comenzar a gestionar la flota.
+            </p>
         </div>
         </div>
     );
